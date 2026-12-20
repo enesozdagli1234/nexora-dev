@@ -25,4 +25,4 @@ Kullanıcı deneyimi (UI/UX), Figma prototipleme, semantik HTML5, duyarlı (resp
 
 ## Geliştirici Ekip
 - **Enes Özdağlı** — Öğrenci No: 250011100
-- **Alper Erantigil** — Öğrenci No: `[Arkadaşının Numarası]`
+- **Alper Erantigil** — Öğrenci No: 250011114
