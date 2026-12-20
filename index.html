@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexora Dev - Dual Developer Studio specializing in full-stack web development, relational database architecture, and GPU computing." />
+  <title>Nexora Dev | Dual Developer Studio</title>
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <form action="islem.php" method="POST" class="contact-form-card p-4 p-lg-5" id="projectContactForm" novalidate>
+  <div id="formAlert" class="alert d-none mb-4" role="alert"></div>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. ZORUNLU BÖLÜM: Mobil Uyumlu Üst Menü (Header & Nav) -->
+  <header class="sticky-top site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3" aria-label="Main Navigation">
+      <div class="container">
+        <a class="navbar-brand brand-logo" href="#hero">&lt;Nexora.dev /&gt;</a>
+        
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#stack">Tech Stack</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
+            </li>
+            <li class="nav-item mt-2 mt-lg-0">
+              <a class="btn btn-emerald px-4 py-2" href="#contact">Get in Touch</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. ZORUNLU BÖLÜM: Karşılama Alanı (Hero Section) -->
+    <section id="hero" class="hero-section py-5">
+      <div class="container py-lg-5">
+        <div class="row align-items-center g-5">
+          <!-- Sol Kolon: Başlık & Açıklama -->
+          <div class="col-lg-7">
+            <div class="studio-badge mb-3">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>DUAL DEVELOPER STUDIO</span>
+            </div>
+            <h1 class="hero-title mb-4">Two Developers. One Engineering Vision.</h1>
+            <p class="hero-subtitle mb-4">
+              We are a 2-person Computer Programming developer duo specializing in full-stack web applications, relational database design, and system architectures.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#projects" class="btn btn-emerald btn-lg px-4">View Projects</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-slate btn-lg px-4">GitHub Team</a>
+            </div>
+          </div>
+
+          <!-- Sağ Kolon: Semantik Figure İçinde Terminal Kartı -->
+          <div class="col-lg-5">
+            <figure class="terminal-window m-0">
+              <div class="terminal-header d-flex align-items-center gap-2">
+                <span class="win-dot dot-red" aria-hidden="true"></span>
+                <span class="win-dot dot-yellow" aria-hidden="true"></span>
+                <span class="win-dot dot-green" aria-hidden="true"></span>
+                <span class="terminal-path ms-2">nexora@dev: ~/portfolio</span>
+              </div>
+              <div class="terminal-body">
+                <p class="cmd-line mb-2"><span class="text-emerald">$</span> whoami</p>
+                <p class="terminal-team-name mb-3">Nexora Dev Team</p>
+                <ul class="list-unstyled terminal-specs mb-4">
+                  <li>&gt; focus: full-stack &amp; systems</li>
+                  <li>&gt; database: relational design</li>
+                  <li>&gt; stack: PHP / Python / SQL / CUDA</li>
+                </ul>
+                <hr class="terminal-divider" />
+                <p class="cmd-line mb-2"><span class="text-emerald">$</span> build --with-purpose</p>
+                <p class="text-cyan mb-0">[✓] Learning. Building. Iterating. <span class="cursor-block" aria-hidden="true"></span></p>
+              </div>
+              <figcaption class="visually-hidden">Interactive terminal summary of Nexora Dev Team capabilities.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ZORUNLU BÖLÜM: Hakkımızda (About Us) -->
+    <section id="about" class="section-block border-top-slate py-5">
+      <div class="container py-lg-4">
+        <span class="section-tag">01 / ABOUT US</span>
+        <h2 class="section-heading mt-2 mb-5">Curiosity, grounded in systems.</h2>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <article class="h-100 d-flex flex-column justify-content-center pe-lg-4">
+              <h3 class="sub-heading mb-3">Understanding how things work. Then making them work better.</h3>
+              <p class="text-muted-slate mb-4">
+                We approach development from the ground up: hardware, infrastructure, data, and the applications that connect them. Together, we break complex problems into practical, maintainable solutions.
+              </p>
+              <p class="experience-highlight mb-0">
+                <span class="text-emerald me-2" aria-hidden="true">↳</span>
+                Hands-on IT infrastructure &amp; hardware troubleshooting experience
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-6">
+            <article class="edu-card h-100 p-4 p-lg-5">
+              <span class="card-kicker text-cyan">EDUCATION / IN PROGRESS</span>
+              <h3 class="edu-title mt-3 mb-3">Associate Degree in Computer Programming</h3>
+              <p class="text-muted-slate mb-4">
+                A solid foundation in procedural &amp; object-oriented programming, relational databases, and modern responsive web technologies.
+              </p>
+              <p class="mono-tagline text-emerald mb-0">Analytical thinking. Practical engineering.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teknik Yetkinlikler (02 / TECH STACK) -->
+    <section id="stack" class="section-block border-top-slate py-5">
+      <div class="container py-lg-4">
+        <span class="section-tag">02 / TECH STACK</span>
+        <h2 class="section-heading mt-2 mb-2">Our technical building blocks.</h2>
+        <p class="text-muted-slate mb-5">The languages, tools, and technologies we work with.</p>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <article class="stack-card h-100 p-4">
+              <h3 class="stack-category mb-3"><span class="text-cyan me-2">&lt;/&gt;</span>Languages</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">C</span>
+                <span class="tech-pill">Python</span>
+                <span class="tech-pill">PHP</span>
+                <span class="tech-pill">JavaScript</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="stack-card h-100 p-4">
+              <h3 class="stack-category mb-3"><span class="text-cyan me-2">⛁</span>Databases</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">MSSQL</span>
+                <span class="tech-pill">SQL</span>
+                <span class="tech-pill">Normalization</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="stack-card h-100 p-4">
+              <h3 class="stack-category mb-3"><span class="text-cyan me-2">◈</span>Web Technologies</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">HTML5</span>
+                <span class="tech-pill">CSS3</span>
+                <span class="tech-pill">Bootstrap 5</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <article class="stack-card h-100 p-4">
+              <h3 class="stack-category mb-3"><span class="text-cyan me-2">⚙</span>Tools &amp; Compute</h3>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="tech-pill">Git</span>
+                <span class="tech-pill">GitHub</span>
+                <span class="tech-pill">CUDA</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ZORUNLU BÖLÜM: Projeler Kartları - En Az 3 Kartlı Grid Yapısı (03 / SELECTED WORK) -->
+    <section id="projects" class="section-block border-top-slate py-5">
+      <div class="container py-lg-4">
+        <span class="section-tag">03 / SELECTED WORK</span>
+        <h2 class="section-heading mt-2 mb-2">From concept to implementation.</h2>
+        <p class="text-muted-slate mb-5">A selection of projects across data, compute, and the web.</p>
+
+        <div class="row g-4">
+          <!-- Proje Kartı 1 -->
+          <div class="col-lg-4">
+            <article class="project-card h-100 d-flex flex-column">
+              <figure class="project-preview m-0">
+                <img src="https://placehold.co/600x320/162033/38BDF8?text=RELATIONAL+MSSQL+SCHEMA" alt="Automotive Fleet and Manufacturing Relational Database Schema Diagram" class="img-fluid w-100" />
+              </figure>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="project-meta mb-2">01 / DATABASE SYSTEMS</span>
+                <h3 class="project-title mb-3">Automotive Fleet &amp; Manufacturing DB</h3>
+                <p class="text-muted-slate mb-4">
+                  Relational MSSQL schema normalization, stored procedures, and high-efficiency query optimization for vehicle fleet logistics.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mb-4 mt-auto">
+                  <span class="tech-pill">MSSQL</span>
+                  <span class="tech-pill">SQL</span>
+                  <span class="tech-pill">Database Design</span>
+                </div>
+                <a href="#contact" class="project-link">View project ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Proje Kartı 2 -->
+          <div class="col-lg-4">
+            <article class="project-card h-100 d-flex flex-column">
+              <figure class="project-preview m-0">
+                <img src="https://placehold.co/600x320/162033/10B981?text=CUDA+GPU+BENCHMARK" alt="CUDA GPU Computing Environment and Python Benchmark Chart" class="img-fluid w-100" />
+              </figure>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="project-meta mb-2">02 / GPU COMPUTING</span>
+                <h3 class="project-title mb-3">CUDA GPU Computing Setup</h3>
+                <p class="text-muted-slate mb-4">
+                  Hardware-accelerated Python computing environment configured for parallel workload execution and CPU vs. GPU benchmarking.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mb-4 mt-auto">
+                  <span class="tech-pill">Python</span>
+                  <span class="tech-pill">CUDA</span>
+                  <span class="tech-pill">GPU Computing</span>
+                </div>
+                <a href="#contact" class="project-link">View project ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Proje Kartı 3 -->
+          <div class="col-lg-4">
+            <article class="project-card h-100 d-flex flex-column">
+              <figure class="project-preview m-0">
+                <img src="https://placehold.co/600x320/162033/38BDF8?text=DYNAMIC+WEB+PORTAL" alt="Responsive Full-Stack PHP and Bootstrap 5 Web Portal Interface" class="img-fluid w-100" />
+              </figure>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="project-meta mb-2">03 / FULL-STACK WEB</span>
+                <h3 class="project-title mb-3">Dynamic Web Portal</h3>
+                <p class="text-muted-slate mb-4">
+                  Full-stack PHP, semantic HTML5, Bootstrap 5, and interactive JavaScript DOM application with server-side form validation.
+                </p>
+                <div class="d-flex flex-wrap gap-2 mb-4 mt-auto">
+                  <span class="tech-pill">PHP</span>
+                  <span class="tech-pill">Bootstrap 5</span>
+                  <span class="tech-pill">JavaScript</span>
+                </div>
+                <a href="#contact" class="project-link">View project ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ZORUNLU BÖLÜM: Sıkça Sorulan Sorular (FAQ Accordion) -->
+    <section id="faq" class="section-block border-top-slate py-5">
+      <div class="container py-lg-4">
+        <span class="section-tag">04 / FAQ</span>
+        <h2 class="section-heading mt-2 mb-4">Frequently Asked Questions.</h2>
+
+        <div class="accordion custom-accordion" id="nexoraFaqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                How does your 2-developer workflow divide project responsibilities?
+              </button>
+            </h3>
+            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#nexoraFaqAccordion">
+              <div class="accordion-body text-muted-slate">
+                We split architecture cleanly: one developer leads relational database modeling, PHP backend logic, and server-side security, while the other crafts responsive UI/UX interfaces, semantic HTML5/CSS3 structures, and client-side JavaScript DOM interactions.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                Which technologies do you use for full-stack web solutions?
+              </button>
+            </h3>
+            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#nexoraFaqAccordion">
+              <div class="accordion-body text-muted-slate">
+                Our core web stack includes Semantic HTML5, CSS3, Bootstrap 5, Vanilla JavaScript (DOM), PHP for backend processing, SQL/MSSQL for data persistence, and Git/GitHub for version control.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                Are you open to academic collaborations, internships, or freelance builds?
+              </button>
+            </h3>
+            <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#nexoraFaqAccordion">
+              <div class="accordion-body text-muted-slate">
+                Yes. We actively collaborate on software engineering projects, custom database systems, and modern responsive web portals. Use the contact form below to send us your project brief.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ZORUNLU BÖLÜM: İletişim / Teklif Formu (05 / CONTACT) -->
+    <section id="contact" class="section-block border-top-slate py-5">
+      <div class="container py-lg-4">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <span class="section-tag">05 / CONTACT</span>
+            <h2 class="section-heading mt-2 mb-3">Let’s build something solid.</h2>
+            <p class="text-muted-slate mb-4">
+              Have a project, an opportunity, or a technical challenge? Fill out the form and our team will respond promptly.
+            </p>
+            <div class="contact-note p-3">
+              <p class="mono-tagline text-cyan mb-1">// Server-Side Ready</p>
+              <p class="small text-muted-slate mb-0">Form submissions are structured for PHP backend validation and sanitization.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form action="contact.php" method="POST" class="contact-form-card p-4 p-lg-5" id="projectContactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label">Full Name *</label>
+                  <input type="text" class="form-control custom-input" id="fullName" name="full_name" placeholder="Jane Doe" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="emailAddress" class="form-label">Email Address *</label>
+                  <input type="email" class="form-control custom-input" id="emailAddress" name="email" placeholder="jane@example.com" required />
+                </div>
+                <div class="col-12">
+                  <label for="projectType" class="form-label">Project / Inquiry Type</label>
+                  <select class="form-select custom-input" id="projectType" name="project_type">
+                    <option value="web">Full-Stack Web Development</option>
+                    <option value="database">Database Architecture (SQL / MSSQL)</option>
+                    <option value="compute">Python / CUDA Compute Solution</option>
+                    <option value="other">General Collaboration</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="messageBox" class="form-label">Project Details *</label>
+                  <textarea class="form-control custom-input" id="messageBox" name="message" rows="4" placeholder="Tell us about your requirements, timeline, or goals..." required></textarea>
+                </div>
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn btn-emerald btn-lg w-100">Send Message ↗</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. ZORUNLU BÖLÜM: Semantik Footer & Address -->
+  <footer class="site-footer border-top-slate py-4">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-6">
+          <p class="footer-brand mb-1">Nexora Dev | Dual Developer Studio</p>
+          <address class="footer-address mb-0">
+            İzmir, Türkiye &bull; Contact: <a href="mailto:hello@nexoradev.local" class="text-cyan text-decoration-none">hello@nexoradev.local</a>
+          </address>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="footer-motto mb-0">Built with curiosity. Designed with purpose.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
