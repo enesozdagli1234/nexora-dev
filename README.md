@@ -7,7 +7,7 @@ Kullanıcı deneyimi (UI/UX), Figma prototipleme, semantik HTML5, duyarlı (resp
 
 ## Canlı Bağlantılar
 - **Figma Wireframe Tasarımı:** (https://www.figma.com/design/tMdjRDM8DYZ95AzoNMivc0/Proje?node-id=0-1&t=2IdjM9asSRkV4b2D-1)
-- **Canlı Site (Demo):** `[GitHub Pages / Hosting Linkinizi Buraya Ekleyin]`
+- **Canlı Site (Demo):** (https://enesozdagli1234.github.io/nexora-dev/)
 
 ## Kullanılan Teknolojiler
 - **UI/UX:** Figma (Desktop & Mobile Wireframe)
